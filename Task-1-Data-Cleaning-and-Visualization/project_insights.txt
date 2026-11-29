@@ -1,0 +1,15 @@
+
+STUDENT PERFORMANCE ANALYSIS
+
+Total Students: 1000
+
+Average Mathematics Score: 66.09
+Average Reading Score: 69.17
+Average Writing Score: 68.05
+
+Overall Average Score: 67.77
+
+Highest Performing Subject: reading score
+Lowest Performing Subject: math score
+
+Most Common Performance Category: Good
