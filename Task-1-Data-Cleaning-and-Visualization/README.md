@@ -40,8 +40,8 @@ This project was completed as part of my **Data Science Internship at Thiranex**
 Data-Cleaning-Visualization/
 │
 ├── Data_Cleaning_and_Visualization.ipynb
-├── StudentsPerformance.csv
-├── cleaned_students_performance.csv
+├── StudentsPerformance.xls
+├── cleaned_students_performance.xls
 ├── project_insights.txt
 │
 ├── gender_distribution.png
