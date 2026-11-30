@@ -1,0 +1,38 @@
+EXPLORATORY DATA ANALYSIS REPORT
+================================
+
+AVERAGE SUBJECT SCORES
+Math: 66.09
+Reading: 69.17
+Writing: 68.05
+
+SUBJECT PERFORMANCE
+Highest Subject: Reading
+Lowest Subject: Math
+
+GENDER PERFORMANCE
+        math score  reading score  writing score
+gender                                          
+female   63.633205      72.608108      72.467181
+male     68.728216      65.473029      63.311203
+
+TEST PREPARATION ANALYSIS
+                         math score  reading score  writing score
+test preparation course                                          
+completed                 69.695531      73.893855      74.418994
+none                      64.077882      66.534268      64.504673
+
+PARENTAL EDUCATION ANALYSIS
+                             math score  reading score  writing score
+parental level of education                                          
+associate's degree            67.882883      70.927928      69.896396
+bachelor's degree             69.389831      73.000000      73.381356
+high school                   62.137755      64.704082      62.448980
+master's degree               69.745763      75.372881      75.677966
+some college                  67.128319      69.460177      68.840708
+some high school              63.497207      66.938547      64.888268
+
+OVERALL PERFORMANCE
+Average: 67.77
+Highest: 100.00
+Lowest: 9.00
