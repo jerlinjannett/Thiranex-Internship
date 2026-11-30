@@ -1,0 +1,62 @@
+
+=========================================
+CREDIT CARD FRAUD DETECTION
+FINAL DATA ANALYSIS REPORT
+=========================================
+
+1. DATASET INFORMATION
+
+Total Transactions: 283726
+Total Features: 32
+
+2. TRANSACTION ANALYSIS
+
+Legitimate Transactions: 283253
+Fraudulent Transactions: 473
+
+Fraud Percentage:
+0.1667%
+
+3. TRANSACTION AMOUNT ANALYSIS
+
+Average Transaction Amount:
+88.47
+
+Maximum Transaction Amount:
+25691.16
+
+Minimum Transaction Amount:
+0.00
+
+4. MACHINE LEARNING MODEL
+
+Algorithm: Random Forest Classifier
+Number of Trees: 100
+
+5. MODEL PERFORMANCE
+
+Accuracy: 0.9995
+Precision: 0.9583
+Recall: 0.7263
+F1 Score: 0.8263
+AUC Score: 0.9340
+
+6. CONCLUSION
+
+The project analyzed real-world credit card
+transaction data to identify fraudulent
+transactions.
+
+Exploratory Data Analysis helped identify
+transaction patterns and class imbalance.
+
+A Random Forest classification model was
+trained and evaluated using test data.
+
+The model can help identify suspicious
+transactions, but further validation is
+required before real-world deployment.
+
+=========================================
+END OF REPORT
+=========================================
